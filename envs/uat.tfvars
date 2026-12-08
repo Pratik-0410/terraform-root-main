@@ -18,8 +18,6 @@ subnets = {
 }
 
 ec2_instances = {
-  "web-server-1" = { ami_id = "ami-018084e3ec3fb333f
-", instance_type = "t3.small", subnet_key = "public-subnet-1" }
-  "web-server-2" = { ami_id = "ami-018084e3ec3fb333f
-", instance_type = "t3.small", subnet_key = "public-subnet-2" }
+  "web-server-1" = { ami_id = "ami-018084e3ec3fb333f", instance_type = "t3.small", subnet_key = "public-subnet-1" }
+  "web-server-2" = { ami_id = "ami-018084e3ec3fb333f", instance_type = "t3.small", subnet_key = "public-subnet-2" }
 }
